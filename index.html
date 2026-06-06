@@ -1,0 +1,565 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nutri Free – Your Guide to a Balanced Diet</title>
+  <link rel="stylesheet" href="style.css" />
+  <!-- Google Fonts: Playfair Display + DM Sans -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <!-- Remix Icons for nutrition + social icons -->
+  <link href="https://cdn.jsdelivr.net/npm/remixicon@4.2.0/fonts/remixicon.css" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- ========== STICKY NAVBAR ========== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#home" class="nav-logo">
+        <span class="logo-leaf">🌿</span> Nutri<span class="logo-accent">Free</span>
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about">About</a></li>
+        <li><a href="#nutrition">Nutrition</a></li>
+        <li><a href="#planner">Diet Planner</a></li>
+        <li><a href="#bmi">BMI</a></li>
+        <li><a href="#recipes">Recipes</a></li>
+        <li><a href="#tips">Tips</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ========== HOME / HERO ========== -->
+  <section class="hero" id="home">
+    <div class="hero-bg-shapes">
+      <div class="shape shape-1"></div>
+      <div class="shape shape-2"></div>
+      <div class="shape shape-3"></div>
+    </div>
+    <div class="hero-content">
+      <span class="hero-tag">🥦 Eat Smart. Live Well.</span>
+      <h1 class="hero-title">
+        Fuel Your Body<br/>
+        <em>The Right Way</em>
+      </h1>
+      <p class="hero-subtitle">
+        Discover balanced nutrition, personalised meal plans, and science-backed tips to transform your health — one meal at a time.
+      </p>
+      <div class="hero-cta-group">
+        <a href="#planner" class="btn btn-primary">Start Healthy Journey</a>
+        <a href="#about" class="btn btn-outline">Learn More</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat"><strong>6</strong><span>Nutrient Groups</span></div>
+        <div class="stat-divider"></div>
+        <div class="stat"><strong>12+</strong><span>Healthy Recipes</span></div>
+        <div class="stat-divider"></div>
+        <div class="stat"><strong>100%</strong><span>Science-Backed</span></div>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="hero-plate">
+        <div class="plate-ring"></div>
+        <div class="plate-inner">
+          <div class="food-emoji f1">🥑</div>
+          <div class="food-emoji f2">🍎</div>
+          <div class="food-emoji f3">🥕</div>
+          <div class="food-emoji f4">🫐</div>
+          <div class="food-emoji f5">🥦</div>
+          <div class="food-emoji f6">🍋</div>
+          <div class="center-bowl">🥗</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== ABOUT ========== -->
+  <section class="section about" id="about">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Who We Are</span>
+        <h2>Why a Balanced Diet <em>Matters</em></h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-text">
+          <p>
+            A balanced diet provides your body with the essential nutrients it needs to function correctly. Without good nutrition, your body is more prone to disease, infection, fatigue, and low performance.
+          </p>
+          <p>
+            <strong>Nutri Free</strong> is your educational companion on the journey to better eating habits. We break down complex nutrition science into simple, actionable steps that fit your lifestyle.
+          </p>
+          <div class="about-pillars">
+            <div class="pillar">
+              <i class="ri-heart-pulse-line"></i>
+              <span>Boosts Immunity</span>
+            </div>
+            <div class="pillar">
+              <i class="ri-mental-health-line"></i>
+              <span>Mental Clarity</span>
+            </div>
+            <div class="pillar">
+              <i class="ri-run-line"></i>
+              <span>More Energy</span>
+            </div>
+            <div class="pillar">
+              <i class="ri-scales-3-line"></i>
+              <span>Healthy Weight</span>
+            </div>
+          </div>
+        </div>
+        <div class="about-card-stack">
+          <div class="about-card ac-1">
+            <i class="ri-leaf-line"></i>
+            <h4>Natural First</h4>
+            <p>Prioritise whole, unprocessed foods rich in nutrients.</p>
+          </div>
+          <div class="about-card ac-2">
+            <i class="ri-drop-line"></i>
+            <h4>Stay Hydrated</h4>
+            <p>Water is your body's most critical nutrient — drink 8 glasses daily.</p>
+          </div>
+          <div class="about-card ac-3">
+            <i class="ri-restaurant-line"></i>
+            <h4>Eat Mindfully</h4>
+            <p>Slow down, savour your meals, and listen to your body.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== NUTRITION CATEGORIES ========== -->
+  <section class="section nutrition" id="nutrition">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">The Building Blocks</span>
+        <h2>Essential <em>Nutrient Groups</em></h2>
+        <p class="section-desc">Every nutrient plays a unique role. Understanding them helps you build smarter meals.</p>
+      </div>
+      <div class="nutrition-grid">
+
+        <div class="nutrient-card" data-color="#4ade80">
+          <div class="nc-icon">🥩</div>
+          <h3>Proteins</h3>
+          <p>The body's building blocks — essential for muscle repair, enzyme production, and immune function.</p>
+          <ul class="nc-sources">
+            <li>Chicken &amp; Fish</li><li>Eggs &amp; Legumes</li><li>Tofu &amp; Dairy</li>
+          </ul>
+          <div class="nc-bar"><div class="nc-fill" style="width:85%"></div></div>
+          <span class="nc-label">Daily Importance: High</span>
+        </div>
+
+        <div class="nutrient-card" data-color="#fb923c">
+          <div class="nc-icon">🍞</div>
+          <h3>Carbohydrates</h3>
+          <p>Your body's primary fuel source — choose complex carbs for sustained energy and gut health.</p>
+          <ul class="nc-sources">
+            <li>Oats &amp; Brown Rice</li><li>Sweet Potato</li><li>Whole Wheat</li>
+          </ul>
+          <div class="nc-bar"><div class="nc-fill" style="width:90%"></div></div>
+          <span class="nc-label">Daily Importance: Very High</span>
+        </div>
+
+        <div class="nutrient-card" data-color="#facc15">
+          <div class="nc-icon">🍊</div>
+          <h3>Vitamins</h3>
+          <p>Micronutrients that regulate body processes — from vision and immunity to bone strength.</p>
+          <ul class="nc-sources">
+            <li>Citrus Fruits</li><li>Leafy Greens</li><li>Bell Peppers</li>
+          </ul>
+          <div class="nc-bar"><div class="nc-fill" style="width:80%"></div></div>
+          <span class="nc-label">Daily Importance: High</span>
+        </div>
+
+        <div class="nutrient-card" data-color="#60a5fa">
+          <div class="nc-icon">🦴</div>
+          <h3>Minerals</h3>
+          <p>Support bone density, nerve function, and fluid balance throughout your body.</p>
+          <ul class="nc-sources">
+            <li>Dairy &amp; Nuts</li><li>Seeds &amp; Beans</li><li>Dark Chocolate</li>
+          </ul>
+          <div class="nc-bar"><div class="nc-fill" style="width:75%"></div></div>
+          <span class="nc-label">Daily Importance: High</span>
+        </div>
+
+        <div class="nutrient-card" data-color="#c084fc">
+          <div class="nc-icon">🥑</div>
+          <h3>Healthy Fats</h3>
+          <p>Vital for brain health, hormone production, and absorbing fat-soluble vitamins.</p>
+          <ul class="nc-sources">
+            <li>Avocado &amp; Olive Oil</li><li>Walnuts &amp; Flax</li><li>Fatty Fish</li>
+          </ul>
+          <div class="nc-bar"><div class="nc-fill" style="width:70%"></div></div>
+          <span class="nc-label">Daily Importance: Moderate</span>
+        </div>
+
+        <div class="nutrient-card" data-color="#34d399">
+          <div class="nc-icon">🥦</div>
+          <h3>Fiber</h3>
+          <p>Supports digestion, lowers cholesterol, and keeps you feeling full longer.</p>
+          <ul class="nc-sources">
+            <li>Vegetables &amp; Fruit</li><li>Whole Grains</li><li>Lentils &amp; Beans</li>
+          </ul>
+          <div class="nc-bar"><div class="nc-fill" style="width:78%"></div></div>
+          <span class="nc-label">Daily Importance: High</span>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== DIET PLANNER ========== -->
+  <section class="section planner" id="planner">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Personalised Nutrition</span>
+        <h2>Your <em>Diet Planner</em></h2>
+        <p class="section-desc">Select your age group and goal to receive a tailored daily meal plan.</p>
+      </div>
+      <div class="planner-wrapper">
+        <div class="planner-form">
+          <div class="form-group">
+            <label for="ageGroup"><i class="ri-user-line"></i> Age Group</label>
+            <select id="ageGroup">
+              <option value="">-- Select Age Group --</option>
+              <option value="child">Child (5–12 yrs)</option>
+              <option value="teen">Teenager (13–19 yrs)</option>
+              <option value="adult">Adult (20–45 yrs)</option>
+              <option value="senior">Senior (46+ yrs)</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="dietGoal"><i class="ri-focus-3-line"></i> Your Goal</label>
+            <select id="dietGoal">
+              <option value="">-- Select Goal --</option>
+              <option value="weightloss">Weight Loss</option>
+              <option value="muscle">Build Muscle</option>
+              <option value="maintain">Maintain Weight</option>
+              <option value="energy">Boost Energy</option>
+            </select>
+          </div>
+          <button class="btn btn-primary" id="generatePlan" onclick="generateDietPlan()">
+            <i class="ri-leaf-line"></i> Generate My Plan
+          </button>
+        </div>
+        <div class="planner-result" id="plannerResult">
+          <div class="plan-placeholder">
+            <i class="ri-restaurant-2-line"></i>
+            <p>Your personalised meal plan will appear here</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== BMI CALCULATOR ========== -->
+  <section class="section bmi" id="bmi">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Know Your Numbers</span>
+        <h2>BMI <em>Calculator</em></h2>
+        <p class="section-desc">Body Mass Index gives you a quick snapshot of whether your weight is in a healthy range.</p>
+      </div>
+      <div class="bmi-wrapper">
+        <div class="bmi-form">
+          <div class="form-group">
+            <label for="bmiHeight"><i class="ri-arrow-up-line"></i> Height (cm)</label>
+            <input type="number" id="bmiHeight" placeholder="e.g. 170" min="50" max="250" />
+          </div>
+          <div class="form-group">
+            <label for="bmiWeight"><i class="ri-scales-3-line"></i> Weight (kg)</label>
+            <input type="number" id="bmiWeight" placeholder="e.g. 65" min="10" max="300" />
+          </div>
+          <button class="btn btn-primary" onclick="calculateBMI()">
+            <i class="ri-calculator-line"></i> Calculate BMI
+          </button>
+        </div>
+        <div class="bmi-result" id="bmiResult">
+          <div class="bmi-gauge-wrap">
+            <svg class="bmi-arc" viewBox="0 0 200 110" xmlns="http://www.w3.org/2000/svg">
+              <path d="M10,100 A90,90 0 0,1 190,100" fill="none" stroke="#e8f5e9" stroke-width="18" stroke-linecap="round"/>
+              <path id="bmiArcFill" d="M10,100 A90,90 0 0,1 190,100" fill="none" stroke="#4ade80" stroke-width="18" stroke-linecap="round" stroke-dasharray="0 283"/>
+            </svg>
+            <div class="bmi-number-wrap">
+              <span class="bmi-value" id="bmiValue">--</span>
+              <span class="bmi-unit">BMI</span>
+            </div>
+          </div>
+          <div class="bmi-category" id="bmiCategory">Enter your details to see results</div>
+          <div class="bmi-scale">
+            <div class="scale-item underweight">
+              <span class="dot"></span>Under 18.5<br/><small>Underweight</small>
+            </div>
+            <div class="scale-item normal">
+              <span class="dot"></span>18.5–24.9<br/><small>Normal</small>
+            </div>
+            <div class="scale-item overweight">
+              <span class="dot"></span>25–29.9<br/><small>Overweight</small>
+            </div>
+            <div class="scale-item obese">
+              <span class="dot"></span>30+<br/><small>Obese</small>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== RECIPES ========== -->
+  <section class="section recipes" id="recipes">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Eat Deliciously Healthy</span>
+        <h2>Healthy <em>Recipes</em></h2>
+      </div>
+      <div class="recipes-grid">
+
+        <div class="recipe-card">
+          <div class="recipe-img" style="background: linear-gradient(135deg,#bbf7d0,#4ade80)">
+            <span class="recipe-emoji">🥗</span>
+            <span class="recipe-tag-chip">Lunch</span>
+          </div>
+          <div class="recipe-body">
+            <h3>Green Power Salad</h3>
+            <div class="recipe-meta">
+              <span><i class="ri-time-line"></i> 15 min</span>
+              <span><i class="ri-fire-line"></i> 320 kcal</span>
+            </div>
+            <div class="recipe-ingredients">
+              <strong>Ingredients:</strong> Spinach, kale, chickpeas, cherry tomatoes, cucumber, lemon dressing, olive oil, seeds.
+            </div>
+            <div class="recipe-steps">
+              <strong>Steps:</strong>
+              <ol>
+                <li>Wash and dry all vegetables.</li>
+                <li>Toss greens with chickpeas and tomatoes.</li>
+                <li>Drizzle lemon dressing and olive oil.</li>
+                <li>Top with seeds and serve fresh.</li>
+              </ol>
+            </div>
+          </div>
+        </div>
+
+        <div class="recipe-card">
+          <div class="recipe-img" style="background: linear-gradient(135deg,#fde68a,#f59e0b)">
+            <span class="recipe-emoji">🍌</span>
+            <span class="recipe-tag-chip">Breakfast</span>
+          </div>
+          <div class="recipe-body">
+            <h3>Banana Oat Smoothie Bowl</h3>
+            <div class="recipe-meta">
+              <span><i class="ri-time-line"></i> 10 min</span>
+              <span><i class="ri-fire-line"></i> 410 kcal</span>
+            </div>
+            <div class="recipe-ingredients">
+              <strong>Ingredients:</strong> Banana, oats, almond milk, honey, chia seeds, blueberries, granola.
+            </div>
+            <div class="recipe-steps">
+              <strong>Steps:</strong>
+              <ol>
+                <li>Blend banana, oats, and almond milk.</li>
+                <li>Pour into a bowl and add toppings.</li>
+                <li>Drizzle honey and sprinkle chia seeds.</li>
+                <li>Top with granola and blueberries.</li>
+              </ol>
+            </div>
+          </div>
+        </div>
+
+        <div class="recipe-card">
+          <div class="recipe-img" style="background: linear-gradient(135deg,#c7d2fe,#6366f1)">
+            <span class="recipe-emoji">🍲</span>
+            <span class="recipe-tag-chip">Dinner</span>
+          </div>
+          <div class="recipe-body">
+            <h3>Lentil Veggie Soup</h3>
+            <div class="recipe-meta">
+              <span><i class="ri-time-line"></i> 35 min</span>
+              <span><i class="ri-fire-line"></i> 290 kcal</span>
+            </div>
+            <div class="recipe-ingredients">
+              <strong>Ingredients:</strong> Red lentils, carrots, celery, onion, garlic, cumin, turmeric, vegetable broth.
+            </div>
+            <div class="recipe-steps">
+              <strong>Steps:</strong>
+              <ol>
+                <li>Sauté onion, garlic, and celery.</li>
+                <li>Add spices and stir for 1 minute.</li>
+                <li>Add lentils and broth; simmer 25 min.</li>
+                <li>Blend partially and season to taste.</li>
+              </ol>
+            </div>
+          </div>
+        </div>
+
+        <div class="recipe-card">
+          <div class="recipe-img" style="background: linear-gradient(135deg,#fecaca,#f87171)">
+            <span class="recipe-emoji">🥚</span>
+            <span class="recipe-tag-chip">Breakfast</span>
+          </div>
+          <div class="recipe-body">
+            <h3>Veggie Egg Scramble</h3>
+            <div class="recipe-meta">
+              <span><i class="ri-time-line"></i> 12 min</span>
+              <span><i class="ri-fire-line"></i> 280 kcal</span>
+            </div>
+            <div class="recipe-ingredients">
+              <strong>Ingredients:</strong> Eggs, spinach, bell peppers, onion, olive oil, salt, pepper, herbs.
+            </div>
+            <div class="recipe-steps">
+              <strong>Steps:</strong>
+              <ol>
+                <li>Sauté peppers and onion in olive oil.</li>
+                <li>Add spinach and wilt briefly.</li>
+                <li>Whisk eggs and pour over vegetables.</li>
+                <li>Scramble gently, season, and serve.</li>
+              </ol>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== TIPS ========== -->
+  <section class="section tips" id="tips">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Daily Wellness</span>
+        <h2>Health <em>Tips &amp; Habits</em></h2>
+      </div>
+      <div class="tips-slider-wrap">
+        <div class="tips-slider" id="tipsSlider">
+          <!-- Tips are injected by JS -->
+        </div>
+        <div class="slider-controls">
+          <button class="slider-btn" id="prevTip" aria-label="Previous tip"><i class="ri-arrow-left-line"></i></button>
+          <div class="slider-dots" id="sliderDots"></div>
+          <button class="slider-btn" id="nextTip" aria-label="Next tip"><i class="ri-arrow-right-line"></i></button>
+        </div>
+      </div>
+      <div class="tips-extra-grid">
+        <div class="tip-extra-card water">
+          <i class="ri-drop-fill"></i>
+          <h4>Water Intake</h4>
+          <p>Drink <strong>8–10 glasses</strong> (2–2.5L) of water daily. Increase intake during exercise, hot weather, or illness.</p>
+          <div class="water-glasses">
+            <span>💧</span><span>💧</span><span>💧</span><span>💧</span>
+            <span>💧</span><span>💧</span><span>💧</span><span>💧</span>
+          </div>
+        </div>
+        <div class="tip-extra-card exercise">
+          <i class="ri-run-fill"></i>
+          <h4>Exercise Suggestions</h4>
+          <ul>
+            <li>🏃 30 min cardio, 5 days/week</li>
+            <li>🏋️ Strength training, 2–3×/week</li>
+            <li>🧘 Yoga or stretching daily</li>
+            <li>🚶 10,000 steps per day goal</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== CONTACT ========== -->
+  <section class="section contact" id="contact">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Get In Touch</span>
+        <h2>Contact <em>Us</em></h2>
+        <p class="section-desc">Have a question about nutrition or want to share your journey? We'd love to hear from you.</p>
+      </div>
+      <div class="contact-wrapper">
+        <div class="contact-info">
+          <div class="ci-item">
+            <i class="ri-map-pin-line"></i>
+            <div>
+              <strong>Location</strong>
+              <p>Health Campus, Wellness City</p>
+            </div>
+          </div>
+          <div class="ci-item">
+            <i class="ri-mail-line"></i>
+            <div>
+              <strong>Email</strong>
+              <p>hello@nutrifree.com</p>
+            </div>
+          </div>
+          <div class="ci-item">
+            <i class="ri-phone-line"></i>
+            <div>
+              <strong>Phone</strong>
+              <p>+1 (555) 123-4567</p>
+            </div>
+          </div>
+          <div class="contact-quote">
+            "Let food be thy medicine and medicine be thy food."
+            <cite>— Hippocrates</cite>
+          </div>
+        </div>
+        <form class="contact-form" id="contactForm" onsubmit="validateContactForm(event)">
+          <div class="form-group">
+            <label for="contactName"><i class="ri-user-line"></i> Full Name</label>
+            <input type="text" id="contactName" placeholder="Your full name" />
+            <span class="form-error" id="nameError"></span>
+          </div>
+          <div class="form-group">
+            <label for="contactEmail"><i class="ri-mail-line"></i> Email Address</label>
+            <input type="email" id="contactEmail" placeholder="you@example.com" />
+            <span class="form-error" id="emailError"></span>
+          </div>
+          <div class="form-group">
+            <label for="contactMsg"><i class="ri-chat-3-line"></i> Message</label>
+            <textarea id="contactMsg" rows="5" placeholder="Write your message here..."></textarea>
+            <span class="form-error" id="msgError"></span>
+          </div>
+          <button type="submit" class="btn btn-primary">
+            <i class="ri-send-plane-line"></i> Send Message
+          </button>
+          <div class="form-success" id="formSuccess"></div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer">
+    <div class="footer-container">
+      <div class="footer-brand">
+        <span class="logo-leaf">🌿</span> Nutri<span class="logo-accent">Free</span>
+        <p>Your trusted guide to balanced nutrition and a healthier lifestyle.</p>
+      </div>
+      <div class="footer-links">
+        <h5>Quick Links</h5>
+        <ul>
+          <li><a href="#about">About</a></li>
+          <li><a href="#nutrition">Nutrition</a></li>
+          <li><a href="#planner">Diet Planner</a></li>
+          <li><a href="#bmi">BMI Calculator</a></li>
+        </ul>
+      </div>
+      <div class="footer-social">
+        <h5>Follow Us</h5>
+        <div class="social-icons">
+          <a href="#" aria-label="Facebook"><i class="ri-facebook-fill"></i></a>
+          <a href="#" aria-label="Instagram"><i class="ri-instagram-line"></i></a>
+          <a href="#" aria-label="Twitter"><i class="ri-twitter-x-line"></i></a>
+          <a href="#" aria-label="YouTube"><i class="ri-youtube-line"></i></a>
+          <a href="#" aria-label="Pinterest"><i class="ri-pinterest-line"></i></a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2025 NutriFree. All rights reserved. | Designed for a healthier tomorrow 🌱</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
